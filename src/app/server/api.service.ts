@@ -9,6 +9,6 @@ export class ApiService {
   constructor(private api: HttpClient) {}
 
   loadNumber(): Observable<{ click: number }> {
-    return this.api.get<{ click: number }>('http://localhost:3000/number');
+    return this.api.get<{ click: number }>('https://exxpres.vercel.app/number');
   }
 }

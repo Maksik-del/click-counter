@@ -10,7 +10,7 @@ export class ClickService {
 
   ncrement(): Observable<{ click: number }> {
     return this.http.post<{ click: number }>(
-      'http://localhost:3000/number/increment',
+      'https://exxpres.vercel.app/number/increment',
       {}
     );
   }
