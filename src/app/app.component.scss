@@ -1,0 +1,25 @@
+.container {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 4rem;
+
+  .number {
+    color: white;
+    font-size: 6rem;
+  }
+
+  .btn {
+    width: 300px;
+    height: 50px;
+    background-color: red;
+    border: none;
+    border-radius: 0.3125rem;
+    color: white;
+    font-size: 2.3rem;
+    letter-spacing: 0.5rem;
+    cursor: pointer;
+  }
+}
